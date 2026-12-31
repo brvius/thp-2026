@@ -808,3 +808,11 @@ article em{font-style:normal;font-weight:700;color:var(--signal)}
  .newsprint p{font-size:16px}
 }
 #evening,#extra{scroll-margin-top:24px}
+
+/* Mobile reading controls and iPhone safe areas. */
+@media (max-width:800px) {
+ .herofoot{bottom:max(4%,calc(env(safe-area-inset-bottom,0px) + 8px))}
+ .herofoot a,.artlink,.controls button{min-height:44px}
+ #light button{min-width:54px;min-height:44px;top:calc(10px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px));background:#10110fce;border-radius:22px;padding-inline:12px}
+ #months a{min-width:44px}
+}
