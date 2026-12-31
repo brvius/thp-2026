@@ -27,7 +27,9 @@ function jump(n){
  if(!slides[n])return;
  manualFrame();
  const box=slides[n].getBoundingClientRect(),frame=film.getBoundingClientRect();
- film.scrollTo({left:film.scrollLeft+box.left-frame.left-(frame.width-box.width)/2,behavior:reduce.matches?'instant':'smooth'});
+ const left=film.scrollLeft+box.left-frame.left-(frame.width-box.width)/2;
+ if(reduce.matches||typeof film.scrollTo!=='function')film.scrollLeft=left;
+ else film.scrollTo({left:left,behavior:'smooth'});
 }
 film.onscroll=()=>{
  const center=film.getBoundingClientRect().left+film.clientWidth/2;
@@ -40,7 +42,8 @@ $('#prev').onclick=()=>jump(idx-1);$('#next').onclick=()=>jump(idx+1);
 film.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();jump(idx+(e.key==='ArrowRight'?1:-1))}};
 all('[data-full]').forEach(b=>b.onclick=()=>{
  origin=b;
- const img=$('#light img');img.src=b.querySelector('img')?.src||$('.scene img').src;
+ const img=$('#light img'),source=b.querySelector('img')||$('.scene img');
+ img.src=source.src;
  img.alt=b.dataset.title; $('#light p').textContent=img.alt;light.hidden=false;lock();
  $('#close').focus({preventScroll:true});
 });
@@ -99,7 +102,7 @@ audioButton.onclick=async()=>{
    gain.gain.value=0;beep.start();
    for(const sym of '- .... .--.'){
     if(sym===' '){t+=.23;continue}
-    const len=sym==='.'?.075:.225;
+    const len=sym==='.' ? .075 : .225;
     gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(.033,t+.012);
     gain.gain.setValueAtTime(.033,t+len-.012);gain.gain.linearRampToValueAtTime(0,t+len);
     t+=len+.075
@@ -114,13 +117,15 @@ window.addEventListener('pagehide',quiet);
 const winter=$('#winter'),queue=$('.queue'),poster=$('.poster'),endpin=$('.endpin');
 const runway=$('#rewind'),dial=$('#date'),pin=$('#rewind .pin'),fleet=$('#fleet'),course=$('#course'),track=$('#track'),boat=$('#boat');
 track.setAttribute('d',course.getAttribute('d'));
-const lengthAt=course.getTotalLength();
+let lengthAt=0;
+try{lengthAt=course.getTotalLength()}catch(e){/* Keep the rest of the story usable on older WebKit. */}
 function drawShip(t){
+ if(!lengthAt||typeof course.getPointAtLength!=='function')return;
  const back=t>.55;
  const k=back?1-clamp((t-.55)/.355):clamp((t-.04)/.38);
  const dist=k*lengthAt,p=course.getPointAtLength(dist),q=course.getPointAtLength(Math.min(dist+2,lengthAt)),r=course.getPointAtLength(Math.max(0,dist-2));
  const angle=Math.atan2(q.y-r.y,q.x-r.x)*180/Math.PI+(back?180:0);
- boat.setAttribute('transform','translate('+p.x+' '+p.y+') rotate('+angle+') scale('+(k>.99?.78:1)+')');
+ boat.setAttribute('transform','translate('+p.x+' '+p.y+') rotate('+angle+') scale('+(k>.99 ? .78 : 1)+')');
  track.style.strokeDasharray=dist+' '+(lengthAt+50);
  $('#shipstatus').textContent=back?(k<.001?'返抵伊兹密尔':'驶向伊兹密尔'):(k===1?'停靠拉塔基亚':k===0?'从伊兹密尔出发':'驶向拉塔基亚');
  $('#shiptime').textContent=k<.001&&back?'06.23　20:00':k===1?'06.21　23:00':'1948 年 6 月'
@@ -272,7 +277,10 @@ function frame(){
 }
 function refresh(){if(!pending){pending=true;requestAnimationFrame(frame)}}
 addEventListener('scroll',refresh,{passive:true});addEventListener('resize',refresh);addEventListener('pageshow',refresh);
-addEventListener('load',refresh);reduce.addEventListener?.('change',()=>{lastY=-1;refresh()});
+addEventListener('load',refresh);
+function motionChanged(){lastY=-1;refresh()}
+if(reduce.addEventListener)reduce.addEventListener('change',motionChanged);
+else if(reduce.addListener)reduce.addListener(motionChanged);
 if(!reduce.matches){
  for(let i=0;i<26;i++){
   const ember=document.createElement('b');
