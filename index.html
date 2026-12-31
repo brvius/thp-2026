@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11110f">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>多出来的那一年｜THP 虚妄和平 · 2026 开发纪事</title>
+<meta name="description" content="这几个月，我在电脑前忙些什么？从八月画过的一张欧洲地图，到十二月街角的一家面包店，我想把这个故事讲给家人听。">
+<meta property="og:title" content="多出来的那一年｜写给家人的 2026 游戏手记">
+<meta property="og:description" content="我给一款游戏写了个新故事。换你来做决定，明天的报纸会登出怎样的头条？">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://brvius.github.io/thp-2026/media/cover.jpg">
+<link rel="icon" href="media/mark.svg">
+<link rel="preload" as="image" href="media/front.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="year.js"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="#top" aria-label="THP 虚妄和平，返回封面"><img src="media/mark.svg" width="29" height="24" alt=""><strong>THP</strong><i></i><span>虚妄和平</span></a>
+ <div class="controls"><button id="sound" aria-pressed="false" aria-label="电台音效"><i class="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i><span>音效关</span></button>
+ <button id="toggle" aria-controls="chapters" aria-expanded="false">目录<i class="burger"></i></button></div>
+ <div id="months" role="navigation" aria-label="按开发月份阅读">
+  <b>2026</b><a href="#origin">8月</a><a href="#london">9月</a><a href="#october">10月</a><a href="#wire">11月</a><a href="#fleet">12月</a>
+ </div>
+ <div class="meter"></div>
+</header>
+<nav id="chapters" aria-label="篇章目录" hidden>
+ <div><a href="#top">封面<span>2026</span></a>
+ <a href="#origin">两份没签的协议<span>08.26</span></a>
+ <a href="#north">还差丹麦签字<span>08.30</span></a>
+ <a href="#london">伦敦的两本账<span>09.05</span></a>
+ <a href="#september">五幅欧洲画稿<span>09.12</span></a>
+ <a href="#october">旧封面上的年份<span>10.03</span></a>
+ <a href="#rewind">拨回十一个月<span>10.16</span></a>
+ <a href="#pencil">一条线画了十遍<span>10.25</span></a>
+ <a href="#inbox">晚报的三种头条<span>11.08</span></a>
+ <a href="#november">柏林传来的消息<span>11.13</span></a>
+ <a href="#fleet">一艘船的往返<span>12.06</span></a>
+ <a href="#budget">1952 年的号外<span>12.11</span></a>
+ <a href="#straits">一场没打起来的仗<span>12.20</span></a>
+ <a href="#spain">几次意外<span>幕后手记</span></a>
+ <a href="#winter">街对面的面包店<span>12.25</span></a></div>
+</nav>
+<main id="top">
+ <div id="opening">
+ <section class="hero">
+  <div class="scene"><img class="fill" fetchpriority="high" src="media/front.webp" alt="马德里街头，电车停在沙袋后，士兵把一张纸条递给电台旁的战友。"><div class="shade"></div><div class="ash"></div></div>
+  <div class="print-label" aria-hidden="true"><span>西班牙　·　马德里</span><span>2026　/　画稿</span></div>
+  <div class="lead">
+   <div class="kicker">2026 年手记<span></span>THE HOLLOW PEACE</div>
+   <h1>多出来的<wbr>那一年<span class="period">。</span></h1>
+   <p>今年，我给一款游戏写了个新故事。<br class="small">写到要紧处，由你来拿主意。</p>
+  </div>
+  <div class="herofoot"><a href="#origin"><i class="swipe"></i><span class="pc">滚动阅读</span><span class="small">上滑阅读</span></a>
+   <button class="artlink" data-full="front" data-title="马德里 · 街垒旁的电台"><i></i>查看原画</button>
+  </div>
+ </section>
+ </div>
+ <section id="origin" class="pad">
+  <div class="intro text">
+   <div class="dateline"><span>2026 年　/　八月</span><time datetime="2026-08-26">08<span>.</span>26</time></div>
+   <div><h2>这份协议，<br>换你会签吗？</h2>
+    <p>要是你问我，这几个月在电脑前忙些什么，我想先请你看看桌上这张欧洲地图。</p>
+    <p>我给《钢铁雄心 IV》这款游戏写了个新故事，取名《虚妄和平》，英文名缩写是 THP。玩的时候，你先选一个国家，往后大大小小的事都得由你拿主意。</p>
+    <p>这篇手记里有两本日历。一本从 2026 年八月翻到十二月，记着这几个月我在忙什么。另一本翻回上世纪四五十年代，讲的是游戏里虚构的故事。</p>
+    <p class="question">昨天还在打仗的两个国家，今天就肯坐下来签字，答应以后互相帮忙吗？</p>
+    <p>我起初给德国和法国各写了一段结盟的故事。再读一遍才发现，军队还没撤，边界也没谈妥，怎么就轮到签字了？8 月 26 日，我把这两段都撤了下来。</p>
+   </div>
+  </div>
+ </section>
+ <article id="north" class="chronicle">
+  <div class="north-pin">
+   <div class="signature"><div class="tag">8 月 30 日<span>北欧三国商量结盟</span></div>
+    <h2>还差丹麦签字。</h2>
+    <svg viewBox="0 0 500 330" role="img" aria-label="谈判次序示意。挪威和瑞典共同发起，丹麦收齐授权后递交英国。">
+     <defs><pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" fill="none" stroke="#eee8d7" stroke-opacity=".12"/></pattern></defs>
+     <rect width="500" height="330" fill="url(#mesh)"/>
+     <g class="inkway" fill="none" stroke-width="2">
+      <path d="M99 77 Q105 178 308 194" pathLength="1"/>
+      <path d="M392 77 Q404 165 308 194" pathLength="1"/>
+      <path d="M308 194 Q189 185 78 282" pathLength="1"/>
+     </g>
+     <g class="sign" transform="translate(99 77)"><circle r="7"/><text y="-24">奥斯陆</text></g>
+     <g class="sign" transform="translate(392 77)"><circle r="7"/><text y="-24">斯德哥尔摩</text></g>
+     <g class="sign" transform="translate(308 194)"><circle r="7"/><text y="41">哥本哈根</text></g>
+     <g class="sign" transform="translate(78 282)"><circle r="7"/><text y="9" x="66">伦敦</text></g>
+    </svg>
+    <small>从北欧三国到英国，申请这样一路传过去</small>
+   </div>
+  </div>
+  <div class="north-text">
+   <div><h3>一艘商船先出发。</h3><p>想象一艘货船正从挪威开往英国。船主最关心的事很简单，万一海上又打起仗来，谁能护送这船货安全到港？我就从这条航线开始写三国结盟的故事。</p></div>
+   <div><h3>瑞典把问题写到纸上。</h3><p>护航的船谁来造，钱谁来出？遇到危险，听谁指挥？我让瑞典和挪威各自商量。两边都愿意坐下来谈，会议才能开成。</p></div>
+   <div><h3>船还得过海峡。</h3><p>要从波罗的海驶向北海，得经过丹麦附近的海峡。于是我把最后一支笔交给了丹麦。三国都签字后，丹麦才代表大家向英国递交结盟申请。三国约好互相照应，各自的事还由各自做主。</p></div>
+  </div>
+ </article>
+ <article id="madrid" class="folio">
+  <figure><img src="media/table.webp" loading="lazy" width="1370" height="1148" alt="一盏吊灯下，几个人围着摊开的地图商量。"><figcaption>西班牙画稿　/　灯下的地图</figcaption></figure>
+  <div class="prose">
+   <div class="tag">8 月 31 日<span>西班牙</span></div>
+   <h2>内战打响了，<br>西北角保持中立。</h2>
+   <p>再往欧洲西南角看，西班牙正在打内战。我写这段时，先在地图上找到首都马德里。守住首都的那一方，手里还握着多少地方呢？我来回调了几次，最后给他们留下五个地区。</p>
+   <p>画好两边的地盘，还得替军队找驻地。一边有 28 支队伍，另一边有 30 支。我把地图放大，沿着两边交界的地方一点点找，给这 58 支队伍都安排了去处。</p>
+   <p>西北角那块叫<em>加利西亚</em>的地方，我让它暂时置身事外。到了十二月，这张地图还闹出了一件让我哭笑不得的事。</p>
+  </div>
+ </article>
+ <article id="london" class="paper-section">
+  <div class="prose">
+   <div class="tag">9 月 5 日<span>伦敦 · 战后开支</span></div>
+   <h2>答应百姓的事，<br>要等多久才办到？</h2>
+   <p>假如你刚当选，答应过大家两件事。居民的日常生活得有保障，停摆的码头也得尽快开工。现在，伦敦送来了两份计划。</p>
+   <p>一份想把答应过的福利全办到，另一份只够先办最紧要的几项。写这段时，我给每份计划都排了日子。选哪份，就决定了谁得多等一个月。</p>
+   <div class="ledger" data-switch>
+    <div class="alternates" role="group" aria-label="比较九月旧稿里的两种工期"><button aria-pressed="true">保住福利</button><button aria-pressed="false">缩减开支</button></div>
+    <div aria-live="polite">
+     <div data-panel><div class="bar"><span>民生</span><i style="--w:100%"></i>120 天</div><div class="bar"><span>码头</span><i style="--w:75%"></i>90 天</div><p>码头先交工。给居民许下的福利，要再过一个月才能全部兑现。</p></div>
+     <div data-panel hidden><div class="bar"><span>民生</span><i style="--w:75%"></i>90 天</div><div class="bar"><span>码头</span><i style="--w:100%"></i>120 天</div><p>居民先用上基本服务。码头工人还要再等一个月，才能等到工程完工。</p></div>
+    </div>
+    <small>点一点上面两个选项，看看谁要多等一个月。</small>
+   </div>
+   <p>要是赶着交差，也可以少办几件事。可在台上答应得好好的，转头又打了折扣，下次开口，大家还肯信你吗？要是你选了英国，这个难题就交给你了。</p>
+  </div>
+ </article>
+ <section id="september">
+ <div class="gallery-pin">
+ <figure class="album">
+  <div class="line"><div class="tag">9 月 12 日<span>欧洲画稿</span></div><div class="nums"><span id="which">01</span> / 05</div></div>
+  <h2 class="album-title">翻过地图，看见人。</h2>
+  <div id="film" tabindex="0" role="region" aria-label="五张战地插画，可左右滑动或按左右方向键">
+   <button data-full="ballot" data-title="德国 · 选票与电报"><img loading="lazy" src="media/ballot.webp" alt="屋里还在点票，街上的队伍已经排到了门口。"></button>
+   <button data-full="strait" data-title="土耳其 · 海峡瞭望哨"><img loading="lazy" src="media/strait.webp" alt="海峡里一艘船经过，哨兵举起了望远镜。"></button>
+   <button data-full="greece" data-title="希腊 · 山中的前哨"><img loading="lazy" src="media/greece.webp" alt="村口堆起了沙袋，哨兵从石墙后望向对面的山。"></button>
+   <button data-full="quay" data-title="巴塞罗那 · 码头的夜班"><img loading="lazy" src="media/quay.webp" alt="天色刚暗下来，码头工人还在一箱一箱地卸货。"></button>
+   <button data-full="rail" data-title="东欧 · 等一班夜车"><img loading="lazy" src="media/rail.webp" alt="雨水映着车灯，站台边还有人在等消息。"></button>
+  </div>
+  <figcaption><div aria-live="polite"><strong id="title">德国 · 选票与电报</strong><p id="caption">屋里还在点票，街上的队伍已经排到了门口。</p></div>
+  <div class="reel"><button id="prev" aria-label="上一幅原画">上一张</button><button id="next" aria-label="下一幅原画">下一张</button></div></figcaption>
+ </figure>
+ </div>
+ </section>
+ <article id="six" class="prose interval">
+  <div class="tag">9 月 26 日<span>同一个早晨</span></div>
+  <h2>新年第一天，<br>我过了六遍。</h2>
+  <p>整理九月的笔记时，我发现 1947 年元旦这一天，我竟过了六遍。那时游戏从这一天开始。每次重新打开，我都换个国家，看看早晨送到办公桌上的第一份文件会写什么。</p>
+  <ol class="itinerary" aria-label="当日记录的六个试玩视角"><li>苏联</li><li>西德</li><li>法国</li><li>英国</li><li>波兰</li><li>东德</li></ol>
+  <p>在英国，我得想想，北欧三国的申请送来了，该怎么答复？换到德国，连谁来签字都是个问题。那时故事里有两个德国，一个在东，一个在西。</p>
+  <p>六份笔记都只记到了开头。我还得往下玩，亲手做个决定，把游戏进度存起来。等明天再打开，看看它还记不记得我昨天答应过的事。</p>
+ </article>
+ <article id="october" class="old-cover">
+  <div class="first-poster">
+   <div class="tag">10 月 3 日<span>旧封面</span></div>
+   <figure><img src="media/early.webp" loading="lazy" width="1600" height="893" alt="旧封面，窗外的城市升着黑烟，游戏名下还印着 1947 至 1962。"><figcaption>十月留下的旧封面　/　留意标题下的小字</figcaption></figure>
+  </div>
+  <div class="prose">
+   <h2>封面上还写着<br><em>1947</em>。</h2>
+   <p>画这张封面时，我已经把故事想到了 1962 年。可我再看画里那扇窗，忽然很想知道，窗外的房子被炸成这样，从停战到 1947 年元旦，住在这里的人是怎么过来的？</p>
+   <p>几天后，我在两座城市的故事里，看到了他们每天都要操心的事。</p>
+  </div>
+ </article>
+ <article id="railway" class="twocities">
+  <div class="rail-date tag">10 月 6 日<span>一条铁路的两端</span></div>
+  <div class="tale">
+   <div><h2>华沙</h2><h3>列车先给谁用？</h3><p>在波兰首都华沙，我写了一张火车时刻表。眼下先把物资送出去。沿线的修理厂缺什么，也得早点问清。今天能发车，明天车坏了谁来修？</p></div>
+   <div><h2>东柏林</h2><h3>搬了家，去哪儿领粮？</h3><p>到了东柏林，办事员得把两本册子摊开。一本记每家住在哪儿，一本记每家能领多少东西。有人搬了家，得把两边都改了，免得一家人白跑一趟。</p></div>
+  </div>
+  <p class="under">再看封面上的 1947，我才发现，等你打开游戏，这些最值得你来拿主意的事，早就替你办完了。</p>
+ </article>
+ <section id="rewind">
+  <div class="pin"><img class="fill" src="media/rail.webp" alt="雨夜车站，桌上的电报与即将出发的列车。" loading="lazy"><div class="fade"></div>
+   <div class="clock">
+    <div class="tag">10 月 16 日<span>重写开场</span></div>
+    <div class="timecode">游戏里的第一天</div>
+    <div id="date" aria-hidden="true">1947.01.01</div>
+    <div class="ticks"><b></b></div>
+    <div class="reveal"><h2>把这十一个月还给你。</h2>
+    <p>离原定发布只剩一天，我把故事的第一天从 1947 年元旦挪到了 1946 年 2 月 1 日。多出这十一个月，你就来得及决定第一班火车先运什么，也来得及坐到那张桌前，想一想要不要签字。</p></div>
+   </div>
+  </div>
+ </section>
+ <article id="pencil" class="silk">
+   <div class="sketch">
+    <svg viewBox="0 0 114 114" role="img" aria-label="旧画稿中白俄罗斯分界的折线，用不同长度的直线、斜线和小弯连接。">
+     <defs><pattern id="gridpaper" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6V0H6" fill="none" stroke="#644a30" stroke-opacity=".15" stroke-width=".45"/></pattern></defs>
+     <path fill="url(#gridpaper)" d="M0 0H114V114H0Z"/>
+     <g fill="none" stroke="#685340" stroke-width=".4"><path d="M55 8V105" stroke-dasharray="1.8 1.8"/><path d="M0 37H114M0 77H114"/><circle cx="55" cy="8" r="2"/><circle cx="55" cy="105" r="2"/></g>
+     <path class="pencil-stroke" d="M55 8V19L62 29V33L58 39L59 43L50 54V61L55 68V74L51 80L52 84L58 91V98L55 105" pathLength="1" fill="none" stroke="#a43c21" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+     <g fill="#754f39" font-size="4"><text x="6" y="33">西侧</text><text x="96" y="73">东侧</text></g>
+    </svg>
+    <small>沿当时的画稿重走一遍　/　局部示意</small>
+   </div>
+   <div class="prose">
+    <div class="tag">10 月 25 日<span>地图上的铅笔印</span></div>
+    <h2>有一条线，<br>我画到了第十稿。</h2>
+    <p>我给故事想过一种结局，战后要在白俄罗斯境内重新划一条边界。头几遍画得太直，像拿尺子切过。后来加了几个弯，退远一看，每个弯之间竟然隔得一样宽。</p>
+    <p>我找来别的国家的地图，沿着边界慢慢看。有时直直走一大段，有时斜着过去，中间还会冷不丁鼓出一小块。照着这样的起伏，我前后改了 233 个小格，六座城一座都没挪。</p>
+    <p>改完还得沿线走一遍，看看铁路有没有断，房子是不是还在原来的地方。想到城里的人，我又有个问题。换了人管这座城，明天孩子还照常上学吗？</p>
+   </div>
+ </article>
+ <article id="wire">
+  <div class="wire-reel">
+   <div class="tag">11 月 7 日<span>重新读一遍新闻</span></div>
+   <h2>同一件事，<br>能写出几种开头？</h2>
+   <p>十一月，我把几版旧报纸排在一起看。最初我总在挑照片，琢磨标题该用多大的字。后来我想，同一条消息，家长、船长和外交官拿到手，想问的恐怕是三件不同的事。</p>
+  </div>
+  <figure class="wire-photo"><img src="media/radio.webp" width="1370" height="1148" loading="lazy" alt="电台的夜班，戴着耳机的人正在灯下收发消息。"></figure>
+ </article>
+ <article id="inbox" class="paper-section">
+  <div class="prose">
+   <div class="tag">11 月 8 日<span>电报送达记录</span></div>
+   <h2>一封电报，<br>送到 <em>109</em> 个地方。</h2>
+   <p>在 11 月 8 日留下的试玩记录里，我找到了这封电报。那时游戏里的钟刚走到 1946 年 2 月 5 日晚上十点。波罗的海南岸的一段海岸交给了波兰，隔壁的港口仍由东德管理。</p>
+   <p>记录里，收件人的名字足足列了 109 个。我从中挑了三座城市，替当地的晚报各写了一篇头条。点一点下面的地名，就能换一份报纸读。</p>
+  </div>
+  <div class="letters" id="evening" data-switch>
+   <div class="alternates" role="group" aria-label="选择晚报的地方版"><button aria-pressed="true">华沙</button><button aria-pressed="false">伦敦</button><button aria-pressed="false">斯德哥尔摩</button></div>
+   <div class="newsprint evening" aria-live="polite" aria-atomic="true">
+   <div class="mast">
+    <div class="seal"><svg viewBox="0 0 88 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55">
+ <g transform="rotate(-22 44 32)"><circle cx="44" cy="32" r="29" stroke-width="2.6"/><ellipse cx="44" cy="32" rx="14" ry="29"/><path d="M44 3v58M15 32h58M19 18q25 9 50 0M19 46q25-9 50 0"/></g>
+ <path d="M2 47Q3 51 21 46T75 22L86 14Q76 29 26 48T2 47" fill="currentColor" stroke="none"/>
+ <path d="m68 2 2.2 6.2 6.8.4-5.2 4.3 1.7 6.5-5.5-3.9-5.6 3.9 1.7-6.5-5.1-4.3 6.7-.4Z" stroke="none" fill="currentColor"/></svg><b>THP</b></div>
+    <div class="nameplate"><strong>欧陆晚报</strong><span>THE HOLLOW PEACE</span></div>
+    <b class="press-stamp">夜刊</b></div>
+   <div class="colophon"><span>一九四六年二月五日</span><b>波罗的海专电</b><span>第一版</span></div>
+    <div data-panel>
+     <div class="byline">华沙版　／　地方消息</div>
+     <h3>明早，孩子照常上学吗？</h3>
+     <div class="columns"><p><b>科沙林讯</b>　波兰接管这座海滨城市的消息，入夜才传到。学校明早照常上课吗？要是得重新登记，孩子们该带些什么？</p><p>码头上也有人等着回音。明早第一船货卸下来，送货人手里那张单子，该请谁签字？</p></div>
+    </div>
+    <div data-panel hidden>
+     <div class="byline">伦敦版　／　外事专栏</div>
+     <h3>德国那边怎么说？</h3>
+     <div class="columns"><p><b>伦敦讯</b>　值夜的编辑摊开地图，画了两个圈。东边的科沙林改由波兰管理，西边的港口斯德丁仍归东德。</p><p>英国方面正等着波兰和德国的回音。下一次坐到谈判桌前，别处的边界会不会也照着今晚的办法划？</p></div>
+    </div>
+    <div data-panel hidden>
+     <div class="byline">斯德哥尔摩版　／　航运消息</div>
+     <h3>昨天的船票，今天还算数吗？</h3>
+     <div class="columns"><p><b>斯德哥尔摩讯</b>　从瑞典出发时，船长已经把靠岸要用的手续备齐。船才走到半路，对岸换了人管。</p><p>船长想知道，明早靠岸该把单子交给谁。旅客们则翻出昨天买的回程票，打听还能不能坐原来那班船回家。</p></div>
+    </div>
+    <div class="press-foot"><span>虚妄和平</span><span>本报夜班印行</span></div>
+   </div>
+   <small>《欧陆晚报》是我照着游戏里的消息编写的报纸。</small>
+  </div>
+  <div class="prose">
+   <p>写到那张回程票，我又想起八月从挪威出发的货船。地图上只换了一小块颜色，船上的人却连明天怎么回家都得重新打听。</p>
+  </div>
+ </article>
+ <section id="november">
+  <div class="atlas-pin">
+   <div class="atlas-head"><div class="tag">11 月 13 日<span>欧洲年表</span></div><span class="ticker" aria-hidden="true">01 / 03</span></div>
+   <div class="atlas">
+    <div class="europe">
+     <svg viewBox="0 0 900 600" aria-label="欧洲故事示意，消息从柏林传到巴黎和伦敦。" role="img">
+      <path class="wire" pathLength="1" d="M635 220 Q433 71 283 260"/>
+      <path class="wire" pathLength="1" d="M635 220 Q480 210 347 365"/>
+      <g class="city" transform="translate(635 220)"><circle r="27"/><circle r="9"/><text x="0" y="-51">柏林</text></g>
+      <g class="city" transform="translate(283 260)"><circle r="27"/><circle r="9"/><text x="-30" y="-55">伦敦</text></g>
+      <g class="city" transform="translate(347 365)"><circle r="27"/><circle r="9"/><text y="88">巴黎</text></g>
+     </svg>
+    </div>
+    <div class="telegrams text">
+     <div><h2>到了 1952 年，<br>就一定会开战吗？</h2><p>我给故事里的下一场欧洲大战定了个最早的年份，1952 年。可要是那时东德和西德还没统一，仗就得往后推。</p></div>
+     <div><h2>柏林停火了。<br>巴黎和伦敦呢？</h2><p>再往后想一步。假如德国先投降了，英国和法国却还有军队。柏林发来一封停战电报，伦敦和巴黎也得跟着放下武器吗？</p></div>
+     <div><h2>一封电报，<br>结束不了战争。</h2><p>我把决定权留给还在打仗的人。只要英国、法国、美国当中还有一家在打，这一仗就得接着往下写。</p></div>
+    </div>
+   </div>
+   <div class="atlas-foot"><span>游戏故事　·　连线表示消息传递</span><div aria-hidden="true"><i></i><i></i><i></i></div></div>
+  </div>
+ </section>
+ <article id="waiting" class="prose interval">
+  <div class="tag">11 月 28 日<span>离年末还有一个月</span></div>
+  <h2>小国的办公室里，<br>谁来出主意？</h2>
+  <p>那时我盼着十二月中旬就能把游戏交给大家。临近交稿，我看了一眼地图，开头就有 107 个国家。大国有专人帮着管钱、出主意。要是你偏偏喜欢一个小国呢？</p>
+  <p>我挨个翻名单，想看看政府换人时，身边的顾问会不会跟着换。那天只查到 26 个国家写了这样的安排。我在笔记里给自己留了一件事，得亲自等到新政府上任，看看坐在旁边的还是不是原来那几个人。</p>
+  <p>九月，我在六张办公桌前各坐了一个早晨。十二月，我打算在一张桌前多坐一会儿，等一艘船回来。</p>
+ </article>
+ <section id="fleet">
+  <div class="pin">
+   <div class="split">
+    <div class="text"><div class="tag">12 月 6 日<span>地中海试航</span></div>
+     <h2>船进了港，<br>还要开得回来。</h2>
+     <p>故事里，土耳其和叙利亚停了火。叙利亚保住了一座叫拉塔基亚的港口。我把地图放大，海边那枚小船锚还在。</p>
+     <p>可船真的能靠岸吗？我在游戏里先安排好停战的条件，再让叙利亚的一艘军舰从土耳其的伊兹密尔出发，去拉塔基亚停一停，再开回来。</p>
+    </div>
+    <div class="voyage"><figure class="chartmap">
+     <div class="line"><span>东地中海</span><span>TCG PEYK</span></div>
+     <div class="nautical">
+     <svg viewBox="0 0 850 580" role="img" aria-label="驱逐舰从伊兹密尔到拉塔基亚后原路返回，航线仅为示意。">
+      <path id="course" d="M137 104 120 105 82 69 69 89 72 101 63 120 80 129 54 169 39 199 58 212 94 252 128 292 161 332 176 365 216 365 256 395 296 420 336 420 376 420 405 420 445 416 485 376 525 354 565 354 605 354 645 353 685 353 712 350 752 356 792 374 829 391"/>
+      <path id="track"/>
+      <circle cx="137" cy="104" r="8"/><circle cx="829" cy="391" r="8"/>
+      <text x="174" y="115">伊兹密尔</text><text text-anchor="end" x="809" y="460">拉塔基亚</text>
+      <g id="boat" transform="translate(137 104)"><path d="M-20 -9 L8 -9 25 0 8 9 -20 9Z" fill="#ff7e41" stroke="#21150e" stroke-width="3"/><circle r="4"/></g>
+     </svg></div>
+     <figcaption><strong id="shipstatus">从伊兹密尔出发</strong><span id="shiptime">1948 年 6 月</span></figcaption>
+     <p class="note"><span class="following">往下滑，跟船往返一趟。</span>时间来自试玩记录，航线是示意图。</p>
+    </figure></div>
+   </div>
+  </div>
+ </section>
+ <section id="budget" class="pad">
+  <div class="text"><div class="tag">12 月 11 日<span>换你来决定</span></div>
+  <h2>第一批钢材，送去哪儿？</h2>
+  <p>还记得华沙那班火车吗？这回，故事走到了 1952 年。假如苏联在欧洲打赢了仗，铁路炸断了好几段，船厂的工人也在等着开工。眼下这批钢材，只够先顾一头。</p>
+  </div>
+  <div class="decision" id="extra">
+   <p class="note">点一个选项，看看报社会连夜加印哪条新闻。</p>
+   <div class="pick" role="group" aria-label="决定钢材的去向并重印号外"><button aria-pressed="true" data-pick="rail">修复铁路</button><button aria-pressed="false" data-pick="quay">扩建船厂</button></div>
+   <div class="newsprint extra">
+    <div class="mast">
+    <div class="seal"><svg viewBox="0 0 88 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55">
+ <g transform="rotate(-22 44 32)"><circle cx="44" cy="32" r="29" stroke-width="2.6"/><ellipse cx="44" cy="32" rx="14" ry="29"/><path d="M44 3v58M15 32h58M19 18q25 9 50 0M19 46q25-9 50 0"/></g>
+ <path d="M2 47Q3 51 21 46T75 22L86 14Q76 29 26 48T2 47" fill="currentColor" stroke="none"/>
+ <path d="m68 2 2.2 6.2 6.8.4-5.2 4.3 1.7 6.5-5.5-3.9-5.6 3.9 1.7-6.5-5.1-4.3 6.7-.4Z" stroke="none" fill="currentColor"/></svg><b>THP</b></div>
+    <div class="nameplate"><strong>欧陆晚报</strong><span>THE HOLLOW PEACE</span></div>
+    <b class="press-stamp">号外</b></div>
+   <div class="colophon"><span>一九五二年</span><b>莫斯科晚间电讯</b><span>第一版</span></div>
+    <div class="result" aria-live="polite" aria-atomic="true">
+     <div class="deck">战后首批钢材去向已定</div>
+     <h3>列车先行，欧洲抢修铁路</h3>
+     <div class="spread">
+      <figure><div class="plate">
+       <img src="media/rail.webp" loading="lazy" alt="车站的雨夜"><img src="media/quay.webp" loading="lazy" alt="码头的夜班" aria-hidden="true">
+      </div><figcaption>车站的雨夜　／　虚妄和平画报供图</figcaption></figure>
+      <div class="dispatch"><h4>铁道沿线先复工</h4>
+       <p>莫斯科决定把首批钢材运往铁路沿线。工人将先接通被炸断的几段铁轨，好让货车尽早进城。派舰队到大西洋对岸继续作战的计划，暂时搁下。</p>
+       <div class="editorial"><b>街头短评</b><p>等到货车进站，面粉能不能赶在天亮前送到面包房？</p></div>
+      </div>
+     </div>
+    </div>
+    <div class="press-foot"><span>虚妄和平</span><span>本报特刊　免费分送</span></div>
+   </div>
+   <p class="note paper-caption">再点另一个选项，看看同一天的另一种结局。</p>
+  </div>
+ </section>
+ <article id="crossing" class="prose interval">
+  <div class="tag">12 月 12 日<span>换一台电脑</span></div>
+  <h2>换台电脑，<br>那艘船还找得到吗？</h2>
+  <p>十二月中旬，我开始把这一年的东西搬到另一台电脑上。光是那艘船，就有好几件事怕忘。它从哪儿出发，几点靠岸，最后又是哪天回来的？</p>
+  <p>我把当时试过的每一步，连同电脑自动记下来的时间，也一起带了过去。下次再翻到“船回来了”这几个字，我能找到它靠岸的那一晚。换个人来，也知道该从哪个港口出发。</p>
+ </article>
+ <article id="bonds" class="twocities">
+  <div class="rail-date tag">12 月 20 日<span>同样的 36 万</span></div>
+  <div class="tale">
+   <div><h2>西德</h2><h3>借了一笔钱</h3><p>我又从头玩了一回，这次选的是西德。还记得十一月那张晚报吗？海岸交接的消息又来了。游戏里的日历翻到 2 月 18 日，政府向大家借了一笔钱，国库从 36 万涨到了 60 万。</p><p>钱多了。我再看屏幕上表示社会安稳程度的数字，却从 58% 降到了 57%。</p></div>
+   <div><h2>苏联</h2><h3>盖了一批工人住宅</h3><p>另一次，我选了苏联。开头国库里也是 36 万。我拿出 20 万给工人盖房，账上还剩 16 万。</p><p>这回，屏幕上那个表示社会安稳程度的数字往上走了一格，从 52% 升到了 53%。</p></div>
+  </div>
+  <p class="under">九月写伦敦时，我数的是日子，码头还差几天能完工。十二月看着这两本账，我更想知道，那些等房子的工人，什么时候能把家搬进去？</p>
+ </article>
+ <article id="straits" class="folio">
+  <figure><img src="media/strait.webp" loading="lazy" alt="博斯普鲁斯海峡的旧画稿，哨兵正望着经过的船。"><figcaption>九月的海峡画稿　/　十二月的故事</figcaption></figure>
+  <div class="prose">
+   <div class="tag">12 月 20 日<span>土耳其的海峡</span></div>
+   <h2>一场没打起来的仗。</h2>
+   <p>九月有张画，哨兵正举着望远镜看一艘船。画的是土耳其的博斯普鲁斯海峡。从黑海出来的船，得从这里过。那天我选了土耳其，先商量合作的事，订了步枪和卡车，又请来顾问。接着，苏联发来了警告。</p>
+   <ol class="watchlog">
+    <li><time>2 月 2 日</time><b>凌晨四点</b><p>游戏里出现了三十天的倒计时。这条水路还能照常走吗？</p></li>
+    <li><time>2 月 17 日</time><b>过了一半</b><p>时间过去了一半。我又翻出通航的条款，想看看那些船能不能照常过海峡。</p></li>
+    <li><time>2 月 23 日</time><b>晚上十点</b><p>船能通行了。局势缓和下来，屏幕上的倒计时也消失了。</p></li>
+   </ol>
+   <p>我还是没关游戏，一直等到 3 月 9 日。海峡上没有打起来。八月，我还在想怎样把一场战争的开头写好。到了十二月，看着一艘船平平安安开过去，我觉得这也值得写上一章。</p>
+  </div>
+ </article>
+ <article id="tomorrow" class="prose interval">
+  <div class="tag">12 月 25 日<span>把故事留给明天</span></div>
+  <h2>下一次，<br>我想坐到街对面。</h2>
+  <p>这几个月，我常常替办公桌后面的人拿主意。谁来签字，谁来管这座城，谁能让港口重新开工。</p>
+  <p>可要是换我住在街对面，早晨起来，我大概跟你一样，想知道头班车几点来，孩子能不能照常上学，还有，面包店今天开不开门。</p>
+  <p>下一个故事，我想跟着街上的人走一天。最后有一张画，想请你跟我一起看看。</p>
+  <a class="go-poster" href="#winter">跳到最后的画 <span aria-hidden="true">↓</span></a>
+ </article>
+ <section id="spain">
+  <div class="spain-photo"><img src="media/iberia.webp" alt="西班牙电台里，接线员戴着耳机，身后的人正在地图上标记消息。" loading="lazy"></div>
+  <div class="text spain-story">
+   <div class="tag">幕后手记<span>10 月至 12 月</span></div>
+   <h2>翻到背面，<br>是几次意外。</h2>
+   <p>有几件小插曲，现在想起来还挺有意思。点一下标题，就能翻开。</p>
+   <div class="episodes">
+    <details class="episode"><summary><time>10 月</time>日历总在 2 月 9 日停下来</summary>
+     <p>刚把故事的开头提前，我接连试了四个版本，每次到了 1946 年 2 月 9 日，游戏就突然退出。后来，我们把九处放错地方的建筑搬回去，再试一次。这回，日历走到了 2 月 14 日下午四点。</p>
+    </details>
+    <details class="episode" open><summary><time>12.06</time>西班牙还得打败自己？</summary>
+     <p>还记得八月那张西班牙地图吗？十二月，我接着上回的进度往下玩。内战已经打完，赢了的共和国一方却怎么也等不到结盟的消息。我翻开记录，发现电脑闹了个笑话。</p>
+   <div class="logbook">
+    <div>1948 年　·　点日期翻看这一局</div>
+    <div class="days" role="group" aria-label="翻看三个游戏日期"><button aria-pressed="true">2 月 9 日</button><button aria-pressed="false">2 月 10 日</button><button aria-pressed="false">2 月 22 日</button></div>
+    <div class="entries" aria-live="polite">
+     <p>首都和另一座大城都在胜方手里。可电脑把自己人当成了对手，还在等共和国打败共和国。</p>
+     <p hidden>我改好这处判断，再试了一回。晚上七点，西班牙共和国和苏联结成了盟友。地图西北角的加利西亚，依旧独立。</p>
+     <p hidden>我把进度存好，关掉游戏，再打开接着玩。到了 22 日，两国依旧是盟友，邀请信也只寄了一回。</p>
+    </div>
+   </div>
+
+    </details>
+    <details class="episode" id="debug"><summary><time>12.11</time>右下角又多了一张问号脸</summary>
+     <div class="mascot"><img src="media/whale.webp" loading="lazy" width="98" height="119" alt="蓝头发、头顶问号的报错小人。"></div>
+     <p>每次游戏出了错，她就会探出头。我给她换过好几身衣服，还挪了几次位置，免得她把出错的次数挡住。</p>
+   <div class="logs">
+   <div class="line"><b>电脑记下的三次小意外</b><span>点开看缘由</span></div>
+   <details><summary>有了“否则”，却少了“如果”</summary>
+    <p>我想告诉电脑，如果从这一年开始，就照这个办法办，否则用另一个办法。谁知它只读到了后半句。后来我把两个年份分开写，它就知道该听哪一条了。</p><code>[16:07:15][no_game_date]<br>Else/else if not following an if or else if in history/countries/SOV - Soviet union.txt: 1304</code></details>
+   <details><summary>接着上次玩，新人却上不了任</summary><p>从头玩，电脑认得新上任的佐林。接着上次的进度玩，它却不认得了。我把交接顺序改了改，先从名单里找到新人，等他坐稳位子，前任再离开。</p><code>[16:07:16][no_game_date]<br>THP_SOV_zorin_effects.txt:7: recruit_character should only happen in game/history files in order to be executed only at game start</code></details>
+   <details><summary>一份没写收件人的条约</summary><p>有人签了条约，可这事到底该交给谁办？我漏写了收件人。后来先在地图上找到图瓦，看看当时是谁管这片地方，再把条约送过去。</p><code>[16:10:37][1946.02.01.12]<br>THP_MON_R2.txt:2: THP_EW_settle_tuva_treaty: Invalid Scope, supported: State|Country|… provided: None</code></details>
+   <div class="note">每一条都来自那天的测试记录，原文有删节。</div>
+   </div>
+    </details>
+    <details class="episode"><summary><time>12.25</time>一进游戏，照片就变了</summary>
+     <p>挑选国家时，屏幕上明明是新画的肖像。选好进去一看，怎么又成了旧照片？我们把 45 个人的画像挨个核对。我还挑了其中 5 位，从选国家一直看到游戏开始，看看中途还会不会换回旧照片。</p>
+    </details>
+   </div>
+  </div>
+ </section>
+ <section id="winter"><div class="endpin">
+  <div class="poster"><div><div class="tag">12 月 25 日<span>《胜利者的账本》</span></div><h2>让家家户户<br>都有面包！</h2><p>年末，我做了一张宣传画。画上的人抱着一捧麦穗，笑得很灿烂。</p><p>再往下看，镜头到了街对面。</p></div><img src="media/bread.webp" loading="lazy" alt="故事里的宣传画，一名女子怀抱麦穗，身后是农田与拖拉机。"></div>
+  <div class="queue">
+  <img class="fill" loading="lazy" src="media/winter.webp" alt="雪夜里，一名妇女攥着票据在面包柜台前排队。"><div class="fade"></div>
+  <div><div class="tag">年末画稿<span>《胜利者的账本》</span></div>
+  <h2>仗打赢了，<br>面包够分吗？</h2>
+  <p>八月，我在想两个国家肯不肯坐下来签字。到了年末，我最惦记的却是排在队尾的那个人。今晚，轮到她的时候，还能买到一个面包带回家吗？</p></div>
+ </div></div></section>
+</main>
+<footer><div class="line"><strong>THP <span>·</span> 虚妄和平</strong><a href="#top">回到封面</a></div>
+<p>2026 年末　｜　谢谢你陪我走到这里。</p><p>《虚妄和平》是我为《钢铁雄心 IV》创作的非官方故事。文中写的是我当时玩到的结果。换你来选，也许会有另一个结局。地图海岸线取自 Natural Earth。</p></footer>
+<div id="light" role="dialog" aria-modal="true" aria-label="原画放大" hidden><button id="close">关闭</button><img alt=""><p></p></div>
+</body>
+</html>
